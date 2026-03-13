@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "secure-storage",
+    "slug": "secure-storage",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Unlock the app securely after it has been in the background."
+        }
+      ]
+    ],
+    "splash": {
+      "image": "./assets/splash-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#D6D6FC"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.albertshkhyan.secure-storage",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Unlock the app securely after it has been in the background."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.albertshkhyan.securestorage"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

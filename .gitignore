@@ -1,0 +1,113 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.expo.*
+
+# Metro
+.metro-health-check*
+
+# Build outputs
+*.tsbuildinfo
+*.jsbundle
+*.hmap
+*.xccheckout
+
+# Native (uncomment to commit ios/android after prebuild)
+/ios
+/android
+
+# Native secrets & keys
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.keystore
+GoogleService-Info.plist
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Debug & logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+*.pem
+
+# IDE & editors
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Testing
+coverage/
+.nyc_output/
+.jest/
+
+# Watchman
+.watchmanconfig
+
+# Buck (React Native)
+.buckd/
+buck-out/
+
+# Ruby / CocoaPods
+vendor/bundle/
+.bundle/
+*.gemfile.lock
+
+# Android
+.kotlin/
+*.apk
+*.aab
+*.dex
+local.properties
+.gradle/
+android/app/build/
+android/build/
+android/.gradle/
+android/captures/
+android/key.properties
+
+# iOS / Xcode
+ios/build/
+ios/Pods/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+DerivedData/
+
+# Temporary & misc
+*.tmp
+*.temp
+.turbo/
+.vercel/
+.cache/
